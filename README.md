@@ -1,4 +1,4 @@
-# Moody Blocks / Launische Klötze – Website
+# Pajama Blocks / Launische Klötze – Website
 
 Public pages for the game (served via GitHub Pages):
 
